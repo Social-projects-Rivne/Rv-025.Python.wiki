@@ -16,14 +16,12 @@ class NewClass(object):
 
     def method(self):
         """Document string for method
-        """
-        
+        """        
         pass
         
     def method(self):
         """Document string for method
-        """
-        
+        """        
         pass
         
 ```
