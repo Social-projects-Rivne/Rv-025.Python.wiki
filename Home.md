@@ -1,1 +1,4 @@
-Welcome to the Rv-025.Python wiki!
+# Chewing
+
+* Project role responsibilities
+* Python module example
