@@ -1,5 +1,3 @@
-## Project role responsibilities
-
 | Role | Responsibility |
 | ------ | ------ |
 | Techlead | Code review, communication with tech expert |
